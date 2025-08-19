@@ -10,13 +10,19 @@
         <TextBox x:Name="InputNumero" Margin="0,10,0,10" FontSize="14"/>
         
         <Button x:Name="BtnCalcular"
-        Content="Calcular Suma"
-        Width="150" Height="35"/>
+          Content="Calcular Suma"
+          Width="150" Height="35"
+          BorderBrush="#121307"
+          BorderThickness="1"
+          Background="#4CAF50"
+          Foreground="White"
+          CornerRadius="10"/>
 
         <Button x:Name="BtnLimpiar"
-                Content="Limpiar campos"
+                Content="Limpiar campo"
                 Width="150" Height="35"
                 Margin="0,10,0,0"/>
+
         <TextBlock x:Name="Resultado"
                    FontSize="16"
                    Margin="0,20,0,0"/>

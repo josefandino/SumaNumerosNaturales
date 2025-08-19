@@ -72,3 +72,4 @@
 /Users/jf/CSharp/SumaNumerosNaturales/obj/Debug/net8.0/SumaNumerosNaturales.pdb
 /Users/jf/CSharp/SumaNumerosNaturales/obj/Debug/net8.0/SumaNumerosNaturales.genruntimeconfig.cache
 /Users/jf/CSharp/SumaNumerosNaturales/obj/Debug/net8.0/ref/SumaNumerosNaturales.dll
+/Users/jf/CSharp/SumaNumerosNaturales/obj/Debug/net8.0/SumaNumerosNaturales.sourcelink.json
