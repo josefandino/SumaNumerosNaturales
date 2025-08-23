@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SumaNumerosNaturales")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09cabe2249a11dd649ff8a7d273f34be01d336d6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36e0811a0a9a2e04e8c686c788bbe7f19ae40060")]
 [assembly: System.Reflection.AssemblyProductAttribute("SumaNumerosNaturales")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SumaNumerosNaturales")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
